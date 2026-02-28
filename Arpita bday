@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Arpita 🎀</title>
+  <style>
+    body {
+      margin: 0;
+      background: #FFD6E8;
+      font-family: Comic Sans MS, cursive;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      color: #5C3A4A;
+    }
+
+    button {
+      background-color: #FF9ECF;
+      border: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 10px;
+      position: relative;
+    }
+
+    #noBtn {
+      position: absolute;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: hotpink;
+      animation: fall 3s linear infinite;
+    }
+
+    @keyframes fall {
+      0% { top: -10px; }
+      100% { top: 100vh; }
+    }
+
+    #loadingScreen {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: #FFEAF4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-size: 22px;
+      color: #5C3A4A;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- 🎀 LOADING SCREEN -->
+<div id="loadingScreen">
+  <p>Initializing Birthday Protocol… 🎀</p>
+  <p id="scanText">Scanning…</p>
+</div>
+
+<!-- 🎀 MAIN CONTENT -->
+<div id="mainContent" class="hidden">
+  <
